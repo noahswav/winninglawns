@@ -314,6 +314,9 @@ textarea {
   gap: 80px;
 
   align-items: end;
+
+  padding-left: clamp(40px, 6vw, 90px);
+  padding-right: clamp(30px, 4vw, 65px);
 }
 
 .hero-content {
@@ -1261,6 +1264,11 @@ textarea {
     gap: 55px;
   }
 
+  .hero-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
   .hero-review {
     max-width: 420px;
   }
@@ -1347,6 +1355,9 @@ textarea {
 
   .hero-inner {
     gap: 50px;
+
+    padding-left: 0;
+    padding-right: 0;
   }
 
   .hero h1 {
